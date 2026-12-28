@@ -20,7 +20,7 @@ parser.add_argument("--user-name", required=True, help="User name to commit with
 parser.add_argument("--user-email", required=True, help="User email to commit with")
 parser.add_argument("-u", "--remote-url", nargs="+", required=True,
                     help="One or more remote URLs to push to")
-parser.add_argument("-f", "--file", default="activity.log", help="File to append to")
+parser.add_argument("-f", "--file", default="src", help="File to append to")
 parser.add_argument("--min", type=int, default=0, help="Minimum random commits")
 parser.add_argument("--max", type=int, default=100, help="Maximum random commits")
 parser.add_argument("-z", "--zero-chance", type=zero_chance_type, default=0.0,
